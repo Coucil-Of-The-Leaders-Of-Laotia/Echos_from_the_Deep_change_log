@@ -57,4 +57,14 @@
 
   Added groper folk
 
-  
+**v1.2.2**
+
+  Added groper brute
+
+  Changed groper folk to change to a groper brute upon being struck by lightning or attacked by a groper brute
+
+**v1.2.3**
+
+  Added groper healer
+
+  Changed groper brute to change to a groper folk when attacked by a groper healer
