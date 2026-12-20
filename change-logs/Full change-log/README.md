@@ -68,3 +68,12 @@
   Added groper healer
 
   Changed groper brute to change to a groper folk when attacked by a groper healer
+**v1.3.0**
+
+**v1.3.1**
+
+  Added echolite ingot
+
+  Added echolite helmet, echolite chestplate, echolite leggings, and echolite boots
+
+  
